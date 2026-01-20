@@ -1,13 +1,22 @@
-### Hi there 👋
+<h1 align="center">Hi 👋, I'm Monu Chaudhari</h1>
+<h3 align="center">Frontend Developer | MERN Stack Learner</h3>
 
-### Hi 👋 I'm Monu Chaudhari  
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+</p>
 
-Frontend Developer | MERN Stack Learner  
-HTML • CSS • JavaScript • React  
+---
 
 ### 👨‍💻 About Me
-I am a frontend developer focused on building clean, responsive, and real-world web projects.  
-Currently learning the MERN stack and improving my JavaScript and React skills daily.
+- 🌱 Currently learning MERN Stack  
+- 💻 Focused on frontend development  
+- 🧠 Improving JavaScript & React daily  
+- 🚀 Building real-world projects  
+
+---
 
 ### 🛠️ Tech Stack
 - HTML  
@@ -16,20 +25,18 @@ Currently learning the MERN stack and improving my JavaScript and React skills d
 - React  
 - Git & GitHub  
 
-### 🔥 What I'm Working On
-- Responsive website layouts  
-- JavaScript logic & DOM manipulation  
-- React fundamentals  
+---
 
 ### 🎯 Goals
 - Become a full stack developer  
-- Get a remote job or freelancing work  
-- Build strong real-world projects  
+- Get remote job / freelancing work  
+- Build strong developer portfolio  
+
+---
 
 ### 📫 Connect With Me
-- Instagram:  
-- Email: monukumarchaudhari204@gmail.com
-
+- Instagram: https://instagram.com/yourusername  
+- Email: yourmail@gmail.com
 
 <!--
 **monuchoudhary-dev/monuchoudhary-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
