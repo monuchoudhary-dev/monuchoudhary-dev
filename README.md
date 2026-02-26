@@ -35,8 +35,8 @@
 ---
 
 ### 📫 Connect With Me
-- Instagram: https://instagram.com/yourusername  
-- Email: yourmail@gmail.com
+- Instagram: https://instagram.com/monuchaudhari.ai  
+- Email: monukumarchaudhari204@gmail.com
 
 <!--
 **monuchoudhary-dev/monuchoudhary-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
